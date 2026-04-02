@@ -1,0 +1,69 @@
+Design a modern, dark-themed cybersecurity dashboard website for an AI-powered cyber attack log analyzer.
+
+Style:
+- Futuristic SOC (Security Operations Center) interface
+- Dark mode UI with neon accents (blue, red, green)
+- Clean, minimal, high-tech look
+- Use glassmorphism and soft glow effects
+
+Layout:
+- Left sidebar navigation (fixed)
+- Top navbar with search, notifications, and user profile
+- Main dashboard grid layout with cards and charts
+
+Sidebar Menu:
+- Dashboard
+- Analytics
+- Attack Map
+- AI Insights
+- IP Reputation Checker
+- Alerts
+- Attack Simulation
+- Settings
+
+Top Section:
+- Display 4 statistic cards:
+  - Total Attacks
+  - High Risk Attacks
+  - Unique IPs
+  - AI Threat Score (%)
+- Include small trend indicators
+
+Main Section:
+- Real-time attack monitoring graph (line chart)
+- Interactive world map showing attack sources with glowing markers
+
+Middle Section:
+- Live log stream panel (terminal-style, scrolling logs with severity colors)
+- AI behavior analysis panel showing anomalies and confidence score
+
+Bottom Section:
+- IP reputation checker input box with result display (malicious/safe, score, blacklist status)
+- Alerts panel with real-time notifications and severity tags
+
+Advanced Analytics:
+- Pie chart for attack types
+- Bar chart for top attacking IPs
+- Table for attack logs summary
+
+Attack Simulation Module:
+- Button to run simulations (DDoS, brute force, SQL injection)
+- Display results like detection accuracy and response time
+
+Design Details:
+- Use cards with rounded corners and subtle shadows
+- Add hover animations and smooth transitions
+- Use color coding:
+  - Red for critical threats
+  - Yellow for warnings
+  - Green for safe
+  - Blue for informational elements
+
+Typography:
+- Modern font like Inter or Poppins
+- Bold headings, clean readable body text
+
+Extras:
+- Real-time updates feel (live indicators, blinking dots)
+- Responsive design for desktop
+- Include icons for better UX
